@@ -1,0 +1,10 @@
+you need to have the libraries below to run the streamlit app.
+
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+matplotlib
+seaborn
